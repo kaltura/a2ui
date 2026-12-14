@@ -9,5 +9,8 @@
     "@a2ui/web_core": "0.16.1",
     "@a2ui/web_core-0.15": "npm:@a2ui/web_core@0.15.0",
     "ajv": "8.20.0"
+  },
+  "overrides": {
+    "zod": "^4.6.6"
   }
 }
