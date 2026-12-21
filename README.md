@@ -6,7 +6,7 @@
 
 | Folder | Catalog id | A2UI protocol | Renderer release |
 |---|---|---|---|
-| `v4/` | `https://kaltura.github.io/a2ui/v4/catalog.json` | 1.0 | [kaltura-a2ui-components 0.9.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.9.0) on `@a2ui/web_core` 0.16.1. [0.10.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.10.0) on `@a2ui/react` 0.17.1 and `@a2ui/web_core` 0.18 |
+| `v4/` | `https://kaltura.github.io/a2ui/v4/catalog.json` | 1.0 | [kaltura-a2ui-components 0.9.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.9.0) on `@a2ui/react` 0.16.1 and `@a2ui/web_core` 0.16.1. [0.10.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.10.0) on `@a2ui/react` 0.17.1 and `@a2ui/web_core` 0.18 |
 | `v3/` | `https://kaltura.github.io/a2ui/v3/catalog.json` | 1.0 | [kaltura-a2ui-components 0.7.x and 0.8.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.8.0) on `@a2ui/react` and `@a2ui/web_core` 0.15. Frozen. 0.9 serves it only through `buildKalturaCatalog` |
 | `v2/`, `v1/` | Same pattern | 0.9 and older | **Deprecated.** Online and unchanged. No fixes. Do not use them |
 
