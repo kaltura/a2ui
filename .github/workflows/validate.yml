@@ -12,7 +12,7 @@ permissions:
 jobs:
   catalogs:
     name: catalogs and examples
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24-x64-zb
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -27,7 +27,7 @@ jobs:
 
   sdk-check:
     name: python sdk check
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24-x64-zb
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -42,7 +42,7 @@ jobs:
 
   adk-sample:
     name: adk sample
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24-x64-zb
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -58,7 +58,7 @@ jobs:
 
   workflow-lint:
     name: zizmor
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24-x64-zb
     timeout-minutes: 10
     permissions:
       contents: read
