@@ -6,7 +6,7 @@
 
 | Folder | Catalog id | A2UI protocol | Renderer release |
 |---|---|---|---|
-| `v4/` | `https://kaltura.github.io/a2ui/v4/catalog.json` | 1.0 | [kaltura-a2ui-components 0.9.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.9.0) on `@a2ui/react` and `@a2ui/web_core` 0.16.1 or newer 0.16 |
+| `v4/` | `https://kaltura.github.io/a2ui/v4/catalog.json` | 1.0 | [kaltura-a2ui-components 0.9.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.9.0) on `@a2ui/react` 0.16.1 and `@a2ui/web_core` 0.16.1. [0.10.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.10.0) on `@a2ui/react` 0.17.1 and `@a2ui/web_core` 0.18 |
 | `v3/` | `https://kaltura.github.io/a2ui/v3/catalog.json` | 1.0 | [kaltura-a2ui-components 0.7.x and 0.8.x](https://github.com/kaltura/kaltura-a2ui-components/releases/tag/v0.8.0) on `@a2ui/react` and `@a2ui/web_core` 0.15. Frozen. 0.9 serves it only through `buildKalturaCatalog` |
 | `v2/`, `v1/` | Same pattern | 0.9 and older | **Deprecated.** Online and unchanged. No fixes. Do not use them |
 
@@ -38,7 +38,7 @@ Props never carry a Kaltura Session (KS). The host app supplies it in code. Prop
 ```
 v4/
 ├── catalog.json          # Catalog (JSON Schema 2020-12), 18 basic + 12 Kaltura components
-├── common_types.json     # Shared A2UI types, byte copy from @a2ui/web_core 0.16
+├── common_types.json     # Shared A2UI types, byte copy from @a2ui/web_core 0.18
 └── examples/             # 12 message lists: {name, description, messages}
 ```
 
@@ -57,7 +57,7 @@ A runnable example on Google ADK is in [samples/adk-agent](samples/adk-agent/REA
 
 `npm run validate` runs on every pull request and before every deploy:
 
-- v3 and v4 pass the A2UI 1.0 catalog meta-schema (`catalog_definition.json`) of the `@a2ui/web_core` they were built for (0.15 and 0.16).
+- v3 and v4 pass the A2UI 1.0 catalog meta-schema (`catalog_definition.json`) of the `@a2ui/web_core` they were built for (0.15 and 0.18).
 - `common_types.json` is the file from `@a2ui/web_core`.
 - Every example is a valid list of agent-to-renderer messages for this catalog.
 - Every `catalogId` equals its publish URL.
